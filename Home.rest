@@ -2,7 +2,7 @@
 Soapy SDR plugin for SDR Play
 ==========================================
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_logo.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDRPlay/images/soapy_sdr_play_logo.png
 
 The Soapy SDR Play project provides a plugin module to use the SDR Play device within the SoapySDR API and software that supports SoapySDR.
 
