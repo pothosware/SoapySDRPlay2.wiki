@@ -1,0 +1,39 @@
+==========================================
+Soapy SDR plugin for SDR Play
+==========================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_logo.png
+
+The Soapy SDR Play project provides a plugin module to use the SDR Play device within the SoapySDR API and software that supports SoapySDR.
+
+.. contents:: SoapySDRPlay table of contents
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Installers
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* This is a new module, no installers are available yet
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Dependencies
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* Get SDR Play driver binaries from: http://sdrplay.com/
+* Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Building Soapy SDR Play
+^^^^^^^^^^^^^^^^^^^^^^^
+
+The CMake build system will locate mirsdrapi-rsp and SoapySDR development files on your system.
+The plugin module will be built and installed into the SoapySDR modules directories.
+
+::
+
+    git clone https://github.com/pothosware/SoapySDRPlay.git
+    cd SoapySDRPlay
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
