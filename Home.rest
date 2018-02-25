@@ -12,7 +12,9 @@ The Soapy SDR Play project provides a plugin module to use the SDR Play device w
 Installers
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-* This is a new module, no installers are available yet
+Pre-built installers for various systems are available through the Pothos SDR environment.
+
+* https://github.com/pothosware/PothosCore/wiki/Downloads
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Dependencies
