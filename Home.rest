@@ -99,3 +99,30 @@ Probing Soapy SDR Play
         CORR freq range:  MHz
       Sample rates: 0.25, 0.5, 1, 2, 2.048, 6, 7, 8, 9, 10 MSps
       Filter bandwidths: 0.2, 0.3, 0.6, 1.536, 5, 6, 7, 8 MHz
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Troubleshooting
+^^^^^^^^^^^^^^^^^^^^^^^
+In case your SDRPlay dongle is connect but you still get ::
+
+  Probe device driver=sdrplay
+  Error probing device: no sdrplay device found
+
+
+Look at `dmesg` to see if your system has loaded device drivers for the SDR module. They are incompatible with the binary-only driver. Relevant output: ::
+
+  [20084.148384] msi2500 3-2:1.0: Registered as swradio0
+  [20084.148386] msi2500 3-2:1.0: SDR API is still slightly experimental and functionality changes may follow
+
+In this case, edit `/etc/modprobe.d/blacklist.conf` and add: ::
+
+  blacklist sdr_msi3101
+  blacklist msi001
+  blacklist msi2500
+
+Then, remove the offending modules and restart the module loading service (or whatever loads the modules on your Linux distribution): ::
+
+  sudo rmmod msi001 msi2500
+  sudo systemctl restart systemd-modules-load.service
+
+As a last step, unplug and replug your SDRPlay dongle and try to probe it again with `SoapySDRUtil`.
